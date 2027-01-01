@@ -24,7 +24,7 @@ def buffon(n, L=2, t=2):
             r = m.hypot(x,y)
             if 0 < r <= 1:
                 break
-            sin_theta = y/r
+        sin_theta = y/r
         if L/2*sin_theta >= d: # condition to check if needle landed on line
             k+=1
     return (2*L*n)/(t*k)
