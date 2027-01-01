@@ -26,7 +26,7 @@ The script prints each method's absolute error, then the average time in seconds
 
 | Method | Absolute error | Time per call (ms) |
 |---|---|---|
-| Machin | 0.0000000000000009 | 0.36 |
+| Machin | 8.9 × 10⁻¹⁶ | 0.36 |
 | Leibniz | 0.001 | 0.10 |
 | Darts | 0.039 | 0.40 |
 | Buffon | 0.059 | 0.30 |
